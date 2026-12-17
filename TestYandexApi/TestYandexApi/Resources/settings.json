@@ -1,0 +1,72 @@
+{
+  "browserName": "chrome", 
+  "isRemote": false,
+  "isElementHighlightEnabled": true,
+
+  "driverSettings": {
+    "chrome": {
+      "capabilities": {
+        "unhandledPromptBehavior": "ignore"
+      },
+      "options": {
+        "arguments": [
+          "--start-maximized",
+          "--disable-notifications",
+          "--disable-blink-features=AutomationControlled",
+          "--disable-extensions",
+          "--no-sandbox",
+          "--disable-infobars"
+        ],
+        "excludeSwitches": [ "enable-automation" ],
+        "useAutomationExtension": false
+      },
+      "pageLoadStrategy": "normal",
+      "loggingPreferences": {
+        "Performance": "All"
+      }
+    },
+    "firefox": {
+      "capabilities": {
+        "unhandledPromptBehavior": "ignore"
+      },
+      "options": {
+        "arguments": [
+          "-width=1920",
+          "-height=1080"
+        ],
+        "prefs": {
+          "dom.webdriver.enabled": false,
+          "dom.automation.enabled": false,
+          "useAutomationExtension": false
+        }
+      },
+      "pageLoadStrategy": "normal",
+      "loggingPreferences": {
+        "Performance": "All"
+      }
+    }
+  },
+
+  "timeouts": {
+    "timeoutImplicit": 0,
+    "timeoutCondition": 30,
+    "timeoutScript": 10,
+    "timeoutPageLoad": 60,
+    "timeoutPollingInterval": 300,
+    "timeoutCommand": 60
+  },
+
+  "retry": {
+    "number": 2,
+    "pollingInterval": 300
+  },
+
+  "logger": {
+    "language": "en",
+    "logPageSource": false
+  },
+
+  "elementCache": {
+    "isEnabled": false
+  }
+}

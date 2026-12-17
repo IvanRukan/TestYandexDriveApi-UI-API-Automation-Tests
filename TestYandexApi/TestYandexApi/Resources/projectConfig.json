@@ -1,0 +1,11 @@
+{
+  "baseUrl": "https://disk.yandex.ru/",
+  "generation": {
+    "bodyMinLength": 20,
+    "bodyMaxLength": 50,
+    "titleMinLength": 20,
+    "titleMaxLength": 50
+  },
+  "baseUrlApi": "https://cloud-api.yandex.net/v1/disk/",
+  "uploadFolder": "disk:/"
+}

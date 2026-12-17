@@ -1,0 +1,68 @@
+# Build results
+bin/
+obj/
+out/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet packages
+*.nupkg
+packages/
+*.snupkg
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Publish files
+*.publish.xml
+
+# Resharper files
+*.resharper
+*.DotSettings.user
+
+# JetBrains IDEs (IntelliJ, Rider, PyCharm, etc.)
+.idea/
+*.iml
+*.iws
+
+# JetBrains workspace/user settings
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+
+# JetBrains local/per-user settings
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/dbnavigator.xml
+.idea/**/gradle.xml
+.idea/**/libraries
+
+# VS Code files
+.vscode/
+
+# Other files
+*.log
+*.vs/
+*.tmp
+*.cache
+*.config
+
+# Ignore local settings and credentials
+appsettings.Development.json
+appsettings.Local.json
+.env
+.env.*

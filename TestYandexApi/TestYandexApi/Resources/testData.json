@@ -1,0 +1,5 @@
+{
+  "TestImagePath": "test.jpg",
+  "StartExtension": ".txt",
+  "TargetExtension": ".jpg"
+}
